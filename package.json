@@ -1,0 +1,17 @@
+{
+    "name": "lambda-ses-contact",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "build": "npx tsc",
+        "zip": "cd dist && zip -r ../function.zip ."
+    },
+    "devDependencies": {
+        "@types/aws-lambda": "^8.10.147",
+        "@types/node": "^22.13.0",
+        "typescript": "^5.7.0"
+    },
+    "dependencies": {
+        "@aws-sdk/client-ses": "^3.750.0"
+    }
+}
